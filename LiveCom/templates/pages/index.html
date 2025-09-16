@@ -1,0 +1,586 @@
+{% extends 'base.html' %}
+{% load static %}
+
+
+{% block content %}
+
+
+    <!-- Corps de la page -->
+
+    <main>
+        <section class = "py-5" style = "min-height: 80vh;">
+            <div class = "container">
+                <div class = "row align-items-center min-vh-50">
+                    <div class = "col-12 col-lg-6 mb-5 mb-lg-0">
+                        <h1 class = "display-5 fw-bold mb-4">
+                            Système numérique de diffusion publicitaire
+                        </h1>
+                        
+                        <p class = "text-white-75 fs-6 lh-base mb-4 pe-lg-3">
+
+                            WhileCom est une plateforme innovante qui modernise les supports publicitaires en
+                            offrant une diffusion dynamique, interactive et modulable des contenus.  
+                            Notre solution permet d’optimiser la visibilité des campagnes et de maximiser leur impact
+                            grâce à un contrôle simple et centralisé.<br><br>
+                            Notre mission : transformer l’affichage traditionnel en une expérience digitale performante,
+                            flexible et adaptée aux besoins des annonceurs.
+                            
+                        </p>
+                        
+                        <div class = "d-flex align-items-center mb-4">
+                            <div class = "d-flex me-3">
+                                <img src = "https://images.unsplash.com/photo-1560250097-0b93528c311a?w = 50&h = 50&fit = crop&crop = face" alt = "Membre de l'équipe" class = "rounded-circle border border-2 border-dark" width = "50" height = "50" style = "margin-right: -15px; z-index: 3;">
+                                
+                                <img src = "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w = 50&h = 50&fit = crop&crop = face" alt = "Membre de l'équipe" class = "rounded-circle border border-2 border-dark" width = "50" height = "50" style = "margin-right: -15px; z-index: 2;">
+                                
+                                <img src = "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w = 50&h = 50&fit = crop&crop = face" alt = "Membre de l'équipe" class = "rounded-circle border border-2 border-dark" width = "50" height = "50" style = "margin-right: -15px; z-index: 1;">
+                                
+                                <div class = "rounded-circle bg-secondary d-flex align-items-center justify-content-center border border-2 border-dark" style = "width: 50px; height: 50px;">
+                                    <small class = "text-white fw-bold">+2</small>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <a href = "{% url 'contact' %}" class = "btn btn-outline-light btn-lg rounded-pill px-4 py-2 ">Demander une démonstration</a>
+                    </div>
+                    
+                    <div class="col-lg-6 d-none d-lg-block">
+                        <div class="position-relative d-flex justify-content-center align-items-center" style="height: 500px;">
+                            <img src="{% static 'assets/img/Behind-the-scenes-video-content-600x600.jpg' %}" alt="Solution technologique" 
+                            class="img-fluid rounded-circle border border-4 border-primary shadow" 
+                            style="width: 300px; height: 300px; object-fit: cover; z-index: 2;">
+
+                            <img src="{% static 'assets/img/62682-OAWM5Z-193.jpg' %}" alt="Développeur au travail" 
+                            class="img-fluid rounded-circle border border-3 border-secondary position-absolute shadow top-left" 
+                            style="width: 100px; height: 100px; object-fit: cover; top: 20px; left: 50px;">
+
+                            <img src="{% static 'assets/img/9410.jpg' %}" alt="Illustration supplémentaire" 
+                            class="img-fluid rounded-circle border border-3 border-secondary position-absolute shadow top-right" 
+                            style="width: 100px; height: 100px; object-fit: cover; top: 20px; right: 50px;">
+
+                            <img src="{% static 'assets/img/adobestock_244424942.jpeg' %}" alt="Illustration supplémentaire" 
+                            class="img-fluid rounded-circle border border-3 border-secondary position-absolute shadow bottom-left" 
+                            style="width: 100px; height: 100px; object-fit: cover; bottom: 50px; left: 0;">
+
+                            <img src="{% static 'assets/img/blank-advertisement-billboard-with-light-trails-downtown-district-night.jpg' %}" alt="Illustration supplémentaire" 
+                            class="img-fluid rounded-circle border border-3 border-secondary position-absolute shadow bottom-right" 
+                            style="width: 100px; height: 100px; object-fit: cover; bottom: 50px; right: 0;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class = "bg-dark py-5" aria-labelledby = "vision-heading">
+            <div class = "container">
+                <div class = "row align-items-center">
+                    <div class = "col-12 col-lg-8">
+                        <div class = "ps-lg-4">
+                            <span class = "badge bg-primary bg-opacity-10 text-primary px-3 py-2 rounded-pill mb-3">
+                                Notre Vision & Engagement
+                            </span>
+                            
+                            <h2 id = "vision-heading" class = "display-5 fw-bold text-white mb-4">
+                               Réinventer la publicité grâce au numérique
+                            </h2>
+                            
+                            <div class = "text-white fs-6 lh-base mb-4">
+                                <p>
+                                    Nous croyons que la publicité doit évoluer avec son temps.  
+                                    Notre système permet aux annonceurs de diffuser leurs contenus de manière flexible, ciblée et mesurable, en temps réel.
+                                </p>
+                                
+                                <p class = "mb-4">
+                                    Nous nous engageons à fournir une plateforme moderne, simple d’utilisation et
+                                    évolutive, afin de maximiser l’efficacité et la visibilité de vos campagnes publicitaires.
+                                </p>
+                            </div>
+
+                            <button class = "btn btn-outline-light btn-lg rounded-pill px-4 py-2 d-flex align-items-center">
+                                En savoir plus sur nous
+                                <span class = "visually-hidden">à propos de notre vision et engagement</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class = "col-12 col-lg-4 mb-4 mb-lg-0">
+                        <div class = "bg-dark rounded-4 p-2 text-center d-flex align-items-center justify-content-center" style = "min-height: 300px;">
+                            <img src = "{% static 'assets/img/11625793.jpg' %}" 
+                                alt = "Illustration de la vision DeepOctet" 
+                                class = "img-fluid"
+                                style = "max-width: 100%; max-height: 100%; object-fit: contain;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class = "bg-dark text-white py-5" aria-labelledby = "why-us-heading">
+            <div class = "container">
+                <div class = "row align-items-center">
+                    <div class = "col-12 col-lg-6 mb-5 mb-lg-0">
+                        <span class = "badge bg-success bg-opacity-10 text-success px-3 py-2 rounded-pill mb-3">
+                            Pourquoi choisir notre système ?
+                        </span>
+                        
+                        <h2 id = "why-us-heading" class = "display-5 fw-bold text-white mb-4">
+                             Une solution efficace pour vos campagnes
+                        </h2>
+                        
+                        <p class = "text-white-50 fs-6 lh-base pe-lg-4">
+                            Grâce à une technologie innovante, nous permettons aux annonceurs de gérer, planifier et
+                            diffuser leurs campagnes sur plusieurs supports numériques avec une efficacité optimale.
+                        </p>
+                    </div>
+                    
+                    <div class = "col-12 col-lg-6">
+                        <div class = "row g-3">
+                            <div class = "col-6">
+                                <article class = "bg-secondary bg-opacity-25 rounded-3 p-4 h-100">
+                                    <div class = "text-primary fs-4" aria-hidden = "true">
+                                        <i class = "bi bi-plus-lg"></i>
+                                    </div>
+                                    
+                                    <div class = "mt-3">
+                                        <h3 class = "text-white fw-medium mb-0 h5">
+                                            Flexibilité
+                                        </h3>
+                                        <p class = "small mb-0 mt-2 text-white-50">Diffusion modulable selon l’heure, la zone et le public.</p>
+                                    </div>
+                                </article>
+                            </div>
+                            
+                            <div class = "col-6">
+                                <article class = "bg-secondary bg-opacity-25 rounded-3 p-4 h-100">
+                                    <div class = "text-primary fs-4" aria-hidden = "true">
+                                        <i class = "bi bi-plus-lg"></i>
+                                    </div>
+                            
+                                    <div class = "mt-3">
+                                        <h3 class = "text-white fw-medium mb-0 h5">
+                                           Impact renforcé
+                                        </h3>
+                                        <p class = "small mb-0 mt-2 text-white-50">Visibilité accrue grâce aux écrans numériques dynamiques.</p>
+                                    </div>
+                                </article>
+                            </div>
+                            
+                            <div class = "col-6">
+                                <article class = "bg-secondary bg-opacity-25 rounded-3 p-4 h-100">
+                                    <div class = "text-primary fs-4" aria-hidden = "true">
+                                        <i class = "bi bi-plus-lg"></i>
+                                    </div>
+                                    
+                                    <div class = "mt-3">
+                                        <h3 class = "text-white fw-medium mb-0 h5">
+                                            Centralisation
+                                        </h3>
+                                        <p class = "small mb-0 mt-2 text-white-50">Un seul tableau de bord pour piloter toutes vos campagnes.</p>
+                                    </div>
+                                </article>
+                            </div>
+                            
+                            <div class = "col-6">
+                                <article class = "bg-secondary bg-opacity-25 rounded-3 p-4 h-100">
+                                    <div class = "text-primary fs-4" aria-hidden = "true">
+                                        <i class = "bi bi-plus-lg"></i>
+                                    </div>
+                                    
+                                    <div class = "mt-3">
+                                        <h3 class = "text-white fw-medium mb-0 h5">
+                                            Évolutivité
+                                        </h3>
+                                        <p class = "small mb-0 mt-2 text-white-50">Compatible avec plusieurs écrans et réseaux publicitaires.</p>
+                                    </div>
+                                </article>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class = "bg-dark text-white py-5" aria-labelledby = "services-heading">
+            <div class = "container">
+                <div class = "text-center mb-5">
+                    <h2 id = "services-heading" class = "display-5 fw-bold text-white mb-4">
+                        Nos Services
+                    </h2>
+                    <p class = "text-white-50 lead">Des solutions numériques sur mesure pour renforcer la performance de votre entreprise</p>
+                </div>
+                
+                <div class = "row g-4">
+                    <article class = "col-12 col-md-6 col-lg-4">
+                        <div class = "bg-secondary bg-opacity-25 rounded-3 p-4 h-100 transition-all hover-shadow">
+                            <div class = "bg-warning rounded-2 p-3 d-inline-flex align-items-center justify-content-center mb-3" 
+                                style = "width: 60px; height: 60px;" aria-hidden = "true">
+                                <i class = "bi bi-gear-fill text-dark fs-4"></i>
+                            </div>
+                            
+                            <h3 class = "text-white fw-bold mb-3 h5">Gestion des spots </h3>
+                            
+                            <p class = "text-white-50 mb-0">
+                                Téléversez facilement vos vidéos et images publicitaires sur notre plateforme.
+                                Analysez vos campagnes grâce à un tableau de bord complet avec statistiques de diffusion.
+                            </p>
+                        </div>
+                    </article>
+                    
+                    <article class = "col-12 col-md-6 col-lg-4">
+                        <div class = "bg-secondary bg-opacity-25 rounded-3 p-4 h-100 transition-all hover-shadow">
+                            <div class = "bg-info rounded-2 p-3 d-inline-flex align-items-center justify-content-center mb-3" 
+                                style = "width: 60px; height: 60px;" aria-hidden = "true">
+                                <i class = "bi bi-palette-fill text-white fs-4"></i>
+                            </div>
+                            
+                            <h3 class = "text-white fw-bold mb-3 h5">Programmation dynamique</h3>
+                            
+                            <p class = "text-white-50 mb-0">
+                                 Planifiez la diffusion de vos contenus selon des plages horaires précises et des zones géographiques ciblées.
+                                
+                            </p>
+                        </div>
+                    </article>                   
+                    
+                    <div class = "col-12 col-md-6 col-lg-4">
+                        <div class = "bg-secondary bg-opacity-25 rounded-3 p-4 h-100 d-flex flex-column justify-content-center align-items-center text-center border border-primary border-2 border-opacity-50 transition-all hover-shadow-lg">
+                            <div class = "bg-primary rounded-circle p-3 d-inline-flex align-items-center justify-content-center mb-3" 
+                                style = "width: 80px; height: 80px;" aria-hidden = "true">
+                                <i class = "bi bi-plus-lg text-white fs-2"></i>
+                            </div>
+                            
+                            <h3 class = "text-white fw-bold mb-3 h5">Découvrez plus</h3>
+                            
+                            <p class = "text-white-50 mb-3">
+                                Des solutions adaptées à tous les niveaux : du Forfait Argent pour démarrer, au Forfait Platine pour dominer la scène publicitaire. Modernisez votre communication et boostez votre visibilité !
+                            </p>
+                            
+                            <a href="{% url 'services' %}" class = "btn btn-outline-primary btn-sm rounded-pill px-4 py-2">
+                                En savoir plus
+                                <span class = "visually-hidden">sur nos services</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class = "bg-dark text-white py-5" aria-labelledby = "blog-heading">
+            <div class = "container">
+                <div class = "d-flex flex-column flex-md-row justify-content-between align-items-center mb-5">
+                    <h2 id = "blog-heading" class = "display-5 fw-bold text-white mb-3 mb-md-0">
+                        Actualités & Tendances
+                    </h2>
+                    
+                    <button class = "btn btn-outline-light rounded-pill px-4 py-2 d-flex align-items-center">
+                        Voir tous les spot
+                        <i class = "bi bi-arrow-right ms-2" aria-hidden = "true"></i>
+                    </button>
+                </div>
+                
+                <div class = "row g-4">
+                    <article class = "col-12 col-lg-4">
+                        <div class = "bg-secondary bg-opacity-25 rounded-3 overflow-hidden h-100 d-flex flex-column transition-all hover-shadow">
+                            <div class = "position-relative" style = "min-height: 200px;">
+                                <div class = "w-100 h-100 d-flex align-items-center justify-content-center position-relative"
+                                    style = "background: linear-gradient(135deg, #6f42c1 0%, #0d6efd 100%); padding: 1.5rem;">
+                                    
+                                    <span class = "badge bg-white text-dark shadow-sm position-absolute top-0 start-0 m-3 px-3 py-2">
+                                        Publication récente
+                                    </span>
+                                    
+                                    <h3 class = "text-white fw-bold text-center px-3 h4">
+                                        L’essor des panneaux LED numériques
+                                    </h3>
+                                    
+                                    <div class = "position-absolute top-0 end-0 opacity-25">
+                                        <div style = "width: 100px; height: 100px; background: rgba(255,255,255,0.1); 
+                                                transform: rotate(45deg); margin-top: -50px; margin-right: -50px;"></div>
+                                    </div>
+                                    <div class = "position-absolute bottom-0 start-0 opacity-25">
+                                        <div style = "width: 80px; height: 80px; background: rgba(255,255,255,0.1); 
+                                                transform: rotate(45deg); margin-bottom: -40px; margin-left: -40px;"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class = "p-4 flex-grow-1 d-flex flex-column">
+                                <div class = "mb-3">
+                                    <time datetime = "2025-08-08" class = "text-white-50 me-3">8 août 2025</time>
+                                </div>
+
+                                <div class = "mb-3">
+                                    <span class = "badge bg-white text-dark px-3 py-1 rounded-pill me-2">
+                                        Technology
+                                    </span>
+                                </div>
+                                
+                                <p class = "text-white-50 mb-3 flex-grow-1">
+                                     Les écrans LED transforment la publicité extérieure avec une visibilité inégalée, même de jour comme de nuit.
+                                </p>
+                                
+                                <a href = "#" class = "text-white text-decoration-none d-flex align-items-center mt-auto">
+                                    Lire le spot
+                                    <i class = "bi bi-arrow-right ms-2 small"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <article class = "col-12 col-lg-4">
+                        <div class = "bg-secondary bg-opacity-25 rounded-3 overflow-hidden h-100 d-flex flex-column transition-all hover-shadow">
+                            <div class = "position-relative" style = "min-height: 200px;">
+                                <div class = "w-100 h-100 d-flex align-items-center justify-content-center position-relative"
+                                    style = "background: linear-gradient(135deg, #6f42c1 0%, #0d6efd 100%); padding: 1.5rem;">
+                                    
+                                    <span class = "badge bg-white text-dark shadow-sm position-absolute top-0 start-0 m-3 px-3 py-2">
+                                        Publication récente
+                                    </span>
+                                    
+                                    <h3 class = "text-white fw-bold text-center px-3 h4">
+                                        Quand l’IA personnalise la publicité
+                                    </h3>
+                                    
+                                    <div class = "position-absolute top-0 end-0 opacity-25">
+                                        <div style = "width: 100px; height: 100px; background: rgba(255,255,255,0.1); 
+                                                transform: rotate(45deg); margin-top: -50px; margin-right: -50px;"></div>
+                                    </div>
+                                    <div class = "position-absolute bottom-0 start-0 opacity-25">
+                                        <div style = "width: 80px; height: 80px; background: rgba(255,255,255,0.1); 
+                                                transform: rotate(45deg); margin-bottom: -40px; margin-left: -40px;"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class = "p-4 flex-grow-1 d-flex flex-column">
+                                <div class = "mb-3">
+                                    <time datetime = "2025-08-08" class = "text-white-50 me-3">8 août 2025</time>
+                                </div>
+
+                                <div class = "mb-3">
+                                    <span class = "badge bg-white text-dark px-3 py-1 rounded-pill me-2">
+                                        Technology
+                                    </span>
+                                </div>
+                                
+                                <p class = "text-white-50 mb-3 flex-grow-1">
+                                   Grâce à l’intelligence artificielle, les campagnes publicitaires deviennent plus ciblées et pertinentes.
+                                </p>
+                                
+                                <a href = "#" class = "text-white text-decoration-none d-flex align-items-center mt-auto">
+                                    Lire le spot
+                                    <i class = "bi bi-arrow-right ms-2 small"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <article class = "col-12 col-lg-4">
+                        <div class = "bg-secondary bg-opacity-25 rounded-3 overflow-hidden h-100 d-flex flex-column transition-all hover-shadow">
+                            <div class = "position-relative" style = "min-height: 200px;">
+                                <div class = "w-100 h-100 d-flex align-items-center justify-content-center position-relative"
+                                    style = "background: linear-gradient(135deg, #6f42c1 0%, #0d6efd 100%); padding: 1.5rem;">
+                                    
+                                    <span class = "badge bg-white text-dark shadow-sm position-absolute top-0 start-0 m-3 px-3 py-2">
+                                        Publication récente
+                                    </span>
+                                    
+                                    <h3 class = "text-white fw-bold text-center px-3 h4">
+                                        La révolution du Digital Out-of-Home (DOOH)
+                                    </h3>
+                                    
+                                    <div class = "position-absolute top-0 end-0 opacity-25">
+                                        <div style = "width: 100px; height: 100px; background: rgba(255,255,255,0.1); 
+                                                transform: rotate(45deg); margin-top: -50px; margin-right: -50px;"></div>
+                                    </div>
+                                    <div class = "position-absolute bottom-0 start-0 opacity-25">
+                                        <div style = "width: 80px; height: 80px; background: rgba(255,255,255,0.1); 
+                                                transform: rotate(45deg); margin-bottom: -40px; margin-left: -40px;"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class = "p-4 flex-grow-1 d-flex flex-column">
+                                <div class = "mb-3">
+                                    <time datetime = "2025-08-08" class = "text-white-50 me-3">8 août 2025</time>
+                                </div>
+
+                                <div class = "mb-3">
+                                    <span class = "badge bg-white text-dark px-3 py-1 rounded-pill me-2">
+                                        Technology
+                                    </span>
+                                </div>
+                                
+                                <p class = "text-white-50 mb-3 flex-grow-1">
+                                    Le DOOH est aujourd’hui au cœur des stratégies marketing modernes pour toucher un large public efficacement.
+                                </p>
+                                
+                                <a href = "#" class = "text-white text-decoration-none d-flex align-items-center mt-auto">
+                                    Lire le spot
+                                    <i class = "bi bi-arrow-right ms-2 small"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class = "bg-dark text-white py-5" aria-labelledby = "technologies-heading">
+            <div class = "container">
+                <div class = "text-center mb-5">
+                    <h2 id = "technologies-heading" class = "display-5 fw-bold text-white mb-3">
+                        Technologies utilisées
+                    </h2>
+                    <p class = "text-white-50 lead">Les outils et technologies que nous utilisons pour gérer la diffusion des spots</p>
+                </div>
+                
+                <div class = "row g-4 justify-content-center">
+                    <div class = "col-6 col-sm-4 col-md-3 col-lg-2">
+                        <div class = "bg-secondary bg-opacity-25 rounded-3 p-4 text-center h-100 transition-all hover-transform">
+                            <div class = "mb-3">
+                                <img src = "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" 
+                                    alt = "Logo Python" 
+                                    class = "img-fluid"
+                                    style = "width: 60px; height: 60px;">
+                            </div>
+                            <h6 class = "text-white mb-0">Python</h6>
+                        </div>
+                    </div>
+                    
+                    <div class = "col-6 col-sm-4 col-md-3 col-lg-2">
+                        <div class = "bg-secondary bg-opacity-25 rounded-3 p-4 text-center h-100 transition-all hover-transform">
+                            <div class = "mb-3">
+                                <img src = "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" 
+                                    alt = "Logo Django" 
+                                    class = "img-fluid"
+                                    style = "width: 60px; height: 60px;">
+                            </div>
+                            <h6 class = "text-white mb-0">Django</h6>
+                        </div>
+                    </div>
+
+                    <div class = "col-6 col-sm-4 col-md-3 col-lg-2">
+                        <div class = "bg-secondary bg-opacity-25 rounded-3 p-4 text-center h-100 transition-all hover-transform">
+                            <div class = "mb-3">
+                                <img src = "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" 
+                                    alt = "Logo JavaScript" 
+                                    class = "img-fluid"
+                                    style = "width: 60px; height: 60px;">
+                            </div>
+                            <h6 class = "text-white mb-0">JavaScript</h6>
+                        </div>
+                    </div>
+                    
+                    <div class = "col-6 col-sm-4 col-md-3 col-lg-2">
+                        <div class = "bg-secondary bg-opacity-25 rounded-3 p-4 text-center h-100 transition-all hover-transform">
+                            <div class = "mb-3">
+                                <img src = "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" 
+                                    alt = "Logo TypeScript" 
+                                    class = "img-fluid"
+                                    style = "width: 60px; height: 60px;">
+                            </div>
+                            <h6 class = "text-white mb-0">Dart</h6>
+                        </div>
+                    </div>
+                    
+                    <div class = "col-6 col-sm-4 col-md-3 col-lg-2">
+                        <div class = "bg-secondary bg-opacity-25 rounded-3 p-4 text-center h-100 transition-all hover-transform">
+                            <div class = "mb-3">
+                                <img src = "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" 
+                                    alt = "Logo React" 
+                                    class = "img-fluid"
+                                    style = "width: 60px; height: 60px;">
+                            </div>
+                            <h6 class = "text-white mb-0">Flutter</h6>
+                        </div>
+                    </div>
+                    
+                    <div class = "col-6 col-sm-4 col-md-3 col-lg-2">
+                        <div class = "bg-secondary bg-opacity-25 rounded-3 p-4 text-center h-100 transition-all hover-transform">
+                            <div class = "mb-3">
+                                <img src = "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" 
+                                    alt = "Logo Node.js" 
+                                    class = "img-fluid"
+                                    style = "width: 60px; height: 60px;">
+                            </div>
+                            <h6 class = "text-white mb-0">Git</h6>
+                        </div>
+                    </div>
+                                        
+                    <div class = "col-6 col-sm-4 col-md-3 col-lg-2">
+                        <div class = "bg-secondary bg-opacity-25 rounded-3 p-4 text-center h-100 transition-all hover-transform">
+                            <div class = "mb-3">
+                                <img src = "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" 
+                                    alt = "Logo Docker" 
+                                    class = "img-fluid"
+                                    style = "width: 60px; height: 60px;">
+                            </div>
+                            <h6 class = "text-white mb-0">GitHub</h6>
+                        </div>
+                    </div>
+                    
+                    <div class = "col-6 col-sm-4 col-md-3 col-lg-2">
+                        <div class = "bg-secondary bg-opacity-25 rounded-3 p-4 text-center h-100 transition-all hover-transform">
+                            <div class = "mb-3">
+                                <img src = "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" 
+                                    alt = "Logo PostgreSQL" 
+                                    class = "img-fluid"
+                                    style = "width: 60px; height: 60px;">
+                            </div>
+                            <h6 class = "text-white mb-0">MySQL</h6>
+                        </div>
+                    </div>
+                    
+                    <div class = "col-6 col-sm-4 col-md-3 col-lg-2">
+                        <div class = "bg-secondary bg-opacity-25 rounded-3 p-4 text-center h-100 transition-all hover-transform">
+                            <div class = "mb-3">
+                                <img src = "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" 
+                                    alt = "Logo AWS" 
+                                    class = "img-fluid"
+                                    style = "width: 60px; height: 60px;">
+                            </div>
+                            <h6 class = "text-white mb-0">C++</h6>
+                        </div>
+                    </div>
+                    
+                    <div class = "col-6 col-sm-4 col-md-3 col-lg-2">
+                        <div class = "bg-secondary bg-opacity-25 rounded-3 p-4 text-center h-100 transition-all hover-transform">
+                            <div class = "mb-3">
+                                <img src = "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-plain.svg" 
+                                    alt = "Logo Terraform" 
+                                    class = "img-fluid"
+                                    style = "width: 60px; height: 60px;">
+                            </div>
+                            <h6 class = "text-white mb-0">Wordpress</h6>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5" style="background: linear-gradient(135deg, #6f42c1 0%, #4c1d95 100%);">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10 text-center">
+                    <h2 class="display-5 fw-bold mb-4 text-white">Boostez votre visibilité avec nos forfaits</h2>
+                    <p class="lead mb-4 text-white opacity-75">
+                        Choisissez le pack qui correspond à vos besoins : du <strong>Forfait Argent</strong> pour démarrer, 
+                        au <strong>Forfait Platine</strong> pour une diffusion continue et percutante. 
+                        Des solutions adaptées à chaque ambition !
+                    </p>
+                    <a href="#" class="btn btn-light btn-lg px-5 py-2 rounded-pill text-dark fw-semibold">
+                        Découvrir nos forfaits <i class="bi bi-arrow-right ms-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    </main>
+
+    
+
+    
+
+{% endblock  %}

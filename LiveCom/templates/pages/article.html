@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Comprendre les réseaux de neurones siamois en intelligence artificielle</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+</head>
+<body>
+  
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang = "fr">
+    <head>
+        <!-- Métadonnées de la page -->
+
+        <meta charset = "utf-8"/>
+        <meta name = "description" content = "DeepOctet est une entreprise spécialisée dans la création et le développement de solutions numériques personnalisées."/>
+        <meta name = "author" content = "MAZIKOU Franck Souverain"/>
+        <meta name = "viewport" content = "width=device-width, initial-scale=1.0"/>
+        <meta name = "keywords" content = "Solutions numériques, Développement sur mesure, Innovation digitale, Transformation numérique, Applications mobiles, Applications web, Technologies digitales, Services informatiques, Congo-Brazzaville, Afrique centrale, DeepOctet, Conception logicielle, Digitalisation entreprise, Partenaires technologiques, Expertise numérique"/>
+        <meta http-equiv = "X-UA-Compatible" content = "IE=edge">
+        <meta name = "copyright" content = "DeepOctet"/>
+
+        <title>Comprendre les réseaux de neurones siamois en intelligence artificielle</title>
+
+        <!-- Fichiers de styles -->
+
+        <link href = "https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel = "stylesheet"/>
+        <link href = "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel = "stylesheet"/>
+        <link href = "assets/img/icone.png" rel = "icon"/>
+        <link href = "assets/css/style.css" rel = "stylesheet"/>
+    </head>
+    
+    <body class = "bg-dark text-white">
+
+        <!-- Barre de navigation -->
+
+        <nav class = "navbar navbar-expand-lg navbar-dark bg-dark py-3 fixed-top">
+            <div class = "container">
+                <a class = "navbar-brand fw-bold fs-4 text-white" href = "index.html">DeepOctet</a>
+
+                <button class = "navbar-toggler border-0" type = "button" data-bs-toggle = "collapse" data-bs-target = "#navbarNav" aria-controls = "navbarNav" aria-expanded = "false" aria-label = "Toggle navigation">
+                    <span class = "navbar-toggler-icon"></span>
+                </button>
+
+                <div class = "collapse navbar-collapse" id = "navbarNav">
+                    <ul class = "navbar-nav mx-auto mb-2 mb-lg-0">
+                        <li class = "nav-item">
+                            <a class = "nav-link text-white px-3 active" aria-current = "page" href = "index.html">Accueil</a>
+                        </li>
+
+                        <li class = "nav-item">
+                            <a class = "nav-link text-white px-3" href = "about.html">À propos</a>
+                        </li>
+
+                        <li class = "nav-item dropdown">
+                            <a class = "nav-link dropdown-toggle text-white px-3" href = "#" role = "button" data-bs-toggle = "dropdown" aria-expanded = "false">Services & Réalisations</a>
+
+                            <ul class = "dropdown-menu bg-dark border-secondary">
+                                <li><a class = "dropdown-item text-white" href = "services.html">Services</a></li>
+                                <li><a class = "dropdown-item text-white" href = "achievements.html">Réalisations</a></li>
+                            </ul>
+                        </li>
+
+                        <li class = "nav-item">
+                            <a class = "nav-link text-white px-3" href = "blog.html">Blog</a>
+                        </li>
+
+                        <li class = "nav-item">
+                            <a class = "nav-link text-white px-3" href = "contact.html">Contact</a>
+                        </li>
+                    </ul>
+
+                    <div class = "navbar-nav flex-row">
+                        <div class = "nav-item dropdown me-3">
+                            <a class = "nav-link dropdown-toggle text-white d-flex align-items-center" href = "#" role = "button" data-bs-toggle = "dropdown" aria-expanded = "false">
+                                <span class = "me-1">🇫🇷</span> Français
+                            </a>
+
+                            <ul class = "dropdown-menu bg-dark border-secondary">
+                                <li><a class = "dropdown-item text-white" href = "#"><span class = "me-2">🇬🇧</span>English</a></li>
+                                <li><a class = "dropdown-item text-white" href = "#"><span class = "me-2">🇫🇷</span>Français</a></li>
+                            </ul>
+                        </div>
+
+                        <div class = "nav-item d-flex gap-2">
+                            <a href = "#" class = "btn btn-outline-light btn-sm rounded-circle p-2" style = "width: 40px; height: 40px;" aria-label = "WhatsApp">
+                                <i class = "bi bi-whatsapp"></i>
+                            </a>
+
+                            <a href = "#" class = "btn btn-outline-light btn-sm rounded-circle p-2" style = "width: 40px; height: 40px;" aria-label = "Facebook">
+                                <i class = "bi bi-facebook"></i>
+                            </a>
+
+                            <a href = "#" class = "btn btn-outline-light btn-sm rounded-circle p-2" style = "width: 40px; height: 40px;" aria-label = "LinkedIn">
+                                <i class = "bi bi-linkedin"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Corps de la page -->
+
+        <main>
+            <section class="container py-5">
+                <nav aria-label="breadcrumb">
+                    <ol class="breadcrumb">
+                        <li class="breadcrumb-item"><a href="#" class="text-white-50">Accueil</a></li>
+                        <li class="breadcrumb-item"><a href="#" class="text-white-50">Blog</a></li>
+                        <li class="breadcrumb-item active text-white" aria-current="page">Comprendre les réseaux de neurones siamois en intelligence artificielle</li>
+                    </ol>
+                </nav>
+
+                <div class="row mt-4">
+                    <div class="text-start">
+                        <h1 class="mb-4 fw-semibold">Comprendre les réseaux de neurones siamois en intelligence artificielle</h1>
+                        
+                        <div class="mb-3">
+                        <time datetime="2025-08-11" class="text-white-50 me-3">11 août 2025</time>
+                        </div>
+
+                        <div class="mb-3">
+                        <span class="badge bg-secondary text-white px-3 py-1 rounded-pill me-2">
+                            Intelligence Artificielle
+                        </span>
+                        </div>
+
+                        <div class="fs-5 lh-lg mb-4">
+                        <p class="lead">Les réseaux de neurones siamois sont une architecture puissante en apprentissage profond, particulièrement adaptée aux tâches de comparaison et de reconnaissance de similarité.</p>
+                        
+                        <p>Un réseau siamois consiste en deux réseaux neuronaux identiques partageant les mêmes poids. Chaque réseau traite une entrée différente, et leurs sorties sont comparées pour évaluer la distance ou la similarité entre ces entrées.</p>
+                        
+                        <p>Cette approche est très efficace dans les cas où l'on doit déterminer si deux objets sont semblables, comme en reconnaissance faciale, signature manuscrite, ou encore identification d’images similaires.</p>
+
+                        <p>Contrairement aux réseaux classiques, les réseaux siamois apprennent une fonction de distance, ce qui les rend robustes pour reconnaître des paires même si elles n’ont pas été vues auparavant pendant l'entraînement.</p>
+                        
+                        <p>Ils sont entraînés avec des paires d’entrées et un label indiquant si elles sont similaires ou non. La fonction de perte souvent utilisée est la "contrastive loss", qui encourage le réseau à rapprocher les sorties des paires similaires et à éloigner celles des paires différentes.</p>
+                        
+                        <p>Les réseaux de neurones siamois ont révolutionné plusieurs domaines, notamment en biométrie et en vision par ordinateur, en rendant possibles des systèmes de vérification et d’authentification très performants.</p>
+                        </div>
+
+                        <div class="row g-3 mb-4">
+                            <div class="col-6 col-md-3">
+                                <div class="ratio ratio-16x9">
+                                <iframe src="https://www.youtube.com/embed/F86kIZR7hXo" title="Introduction aux réseaux siamois" allowfullscreen></iframe>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <div class="ratio ratio-16x9">
+                                <iframe src="https://www.youtube.com/embed/Vj3hbf2bYKM" title="Tutoriel RNA siamois en Python" allowfullscreen></iframe>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class = "bg-dark text-white py-5">
+            <div class = "container">
+                <div class = "row g-4 justify-content-center">
+                    <div class = "col-lg-4 col-md-6">
+                        <h3 class = "h5 text-white-50 mb-3">DeepOctet</h3>
+                        <p class = "text-white-75 mb-4">
+                            Spécialiste en développement d'applications et solutions web, nous accompagnons les entreprises 
+                            dans leur transformation digitale avec des outils innovants et adaptés à leurs besoins.
+                        </p>
+                        
+                        <div class = "d-flex gap-3">
+                            <a href = "#" class = "btn btn-outline-light btn-sm rounded-circle p-2 d-flex align-items-center justify-content-center" 
+                            style = "width: 40px; height: 40px;" aria-label = "WhatsApp">
+                                <i class = "bi bi-whatsapp"></i>
+                            </a>
+                            <a href = "#" class = "btn btn-outline-light btn-sm rounded-circle p-2 d-flex align-items-center justify-content-center" 
+                            style = "width: 40px; height: 40px;" aria-label = "Facebook">
+                                <i class = "bi bi-facebook"></i>
+                            </a>
+                            <a href = "#" class = "btn btn-outline-light btn-sm rounded-circle p-2 d-flex align-items-center justify-content-center" 
+                            style = "width: 40px; height: 40px;" aria-label = "LinkedIn">
+                                <i class = "bi bi-linkedin"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class = "col-lg-2 col-md-6">
+                        <h5 class = "h5 text-white-50 mb-3">Menu</h5>
+                        <ul class = "nav flex-column">
+                            <li class = "nav-item mb-2">
+                            <a href = "index.html" class = "nav-link text-white p-0 d-flex align-items-center">
+                                <i class = "bi bi-chevron-right text-white me-2 small"></i>
+                                Accueil
+                            </a>
+                        </li>
+                        <li class = "nav-item mb-2">
+                            <a href = "about.html" class = "nav-link text-white p-0 d-flex align-items-center">
+                                <i class = "bi bi-chevron-right text-white me-2 small"></i>
+                                À propos
+                            </a>
+                        </li>
+                        <li class = "nav-item mb-2">
+                            <a href = "services.html" class = "nav-link text-white p-0 d-flex align-items-center">
+                                <i class = "bi bi-chevron-right text-white me-2 small"></i>
+                                Services
+                            </a>
+                        </li>
+                        <li class = "nav-item mb-2">
+                            <a href = "achievements.html" class = "nav-link text-white p-0 d-flex align-items-center">
+                                <i class = "bi bi-chevron-right text-white me-2 small"></i>
+                                Réalisations
+                            </a>
+                        </li>
+                        <li class = "nav-item mb-2">
+                            <a href = "blog.html" class = "nav-link text-white p-0 d-flex align-items-center">
+                                <i class = "bi bi-chevron-right text-white me-2 small"></i>
+                                Blog
+                            </a>
+                        </li>
+                        <li class = "nav-item mb-2">
+                            <a href = "contact.html" class = "nav-link text-white p-0 d-flex align-items-center">
+                                <i class = "bi bi-chevron-right text-white me-2 small"></i>
+                                Contact
+                            </a>
+                        </li>
+                        </ul>
+                    </div>
+
+                    <div class = "col-lg-4 col-md-6">
+                        <h5 class = "h5 text-white-50 mb-3">Nous contacter</h5>
+                        <address class = "text-white-75">
+                            <div class = "d-flex mb-3">
+                                <i class = "bi bi-geo-alt-fill text-white me-2 mt-1"></i>
+                                <span>115 bis avenue Mbousta Mbongo Moungalie,<br>
+                                <span>Brazzaville, République du Congo</span></span>
+                            </div>
+                            <div class = "d-flex mb-3">
+                                <i class = "bi bi-telephone-fill text-white me-2"></i>
+                                <span>+242 05 306 9148 / 06 192 9480</span>
+                            </div>
+                            <div class = "d-flex mb-3">
+                                <i class = "bi bi-envelope-fill text-white me-2"></i>
+                                <a href = "mailto:contact@deepoctet.com" class = "text-white text-decoration-none">contact@deepoctet.com</a>
+                            </div>
+                        </address>
+                    </div>
+                </div>
+
+                <hr class = "my-4 border-secondary">
+                <div class = "text-center">
+                    <p class = "mb-0 text-white-50">
+                        <i class = "bi bi-c-circle me-2 small"></i>
+                        <span class = "fw-medium">DeepOctet</span> — Tous droits réservés <span id = "current-year">2023</span>
+                    </p>
+                </div>
+            </div>
+        </footer>
+
+        <script>
+            document.getElementById('current-year').textContent  =  new Date().getFullYear();
+        </script>
+
+        <script src = "https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+        <script>
+        
+            window.addEventListener("scroll", function () {
+                const navbar  =  document.querySelector(".navbar");
+                if (window.scrollY > 50) {
+                    navbar.classList.add("scrolled");
+                } else {
+                    navbar.classList.remove("scrolled");
+                }
+            });
+
+        </script>
+    </body>
+</html>

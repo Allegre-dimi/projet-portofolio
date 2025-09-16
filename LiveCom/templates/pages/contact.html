@@ -1,0 +1,123 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+        <!-- Corps de la page -->
+
+        <main>
+            <div class="container-fluid p-0">
+                <div class="bg-dark text-white text-center d-flex align-items-center justify-content-center" style="background-image: url('{% static 'assets/img/nous_contacter1.webp' %}'); background-size: cover; background-position: center; height: 400px;">
+                    <h1 class="fw-bold bg-dark bg-opacity-50 p-3 rounded">Nous contacter</h1>
+                </div>
+            </div>
+
+            <section class="container-fluid py-5" id="contact">
+                <div class="row g-0 bg-dark rounded-4 overflow-hidden shadow-lg">
+                    <div class="col-lg-7 p-5">
+                        <div class="mb-4">
+                            <span class="badge bg-primary bg-opacity-10 text-primary mb-2">Contact</span>
+                            <h2 class="fw-bold text-white mb-3">Discutons de votre campagne publicitaire</h2>
+                            <p class="text-white-50">Remplissez ce formulaire pour nous présenter vos besoins en diffusion publicitaire. Notre équipe vous répondra rapidement.</p>
+                        </div>
+                        
+                        <form id="contact-form" novalidate>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="lastname" class="form-label text-white-50 small">Nom *</label>
+                                    <input type="text" class="form-control bg-dark border-secondary text-white" 
+                                        id="lastname" name="lastname" required
+                                        placeholder="Votre nom">
+                                    <div class="invalid-feedback">Veuillez entrer votre nom</div>
+                                </div>
+                                
+                                <div class="col-md-6">
+                                    <label for="firstname" class="form-label text-white-50 small">Prénom</label>
+                                    <input type="text" class="form-control bg-dark border-secondary text-white" 
+                                        id="firstname" name="firstname"
+                                        placeholder="Votre prénom">
+                                </div>
+                                
+                                <div class="col-md-6">
+                                    <label for="email" class="form-label text-white-50 small">Email *</label>
+                                    <input type="email" class="form-control bg-dark border-secondary text-white" 
+                                        id="email" name="email" required
+                                        placeholder="email@exemple.com">
+                                    <div class="invalid-feedback">Veuillez entrer un email valide</div>
+                                </div>
+                                
+                                <div class="col-md-6">
+                                    <label for="company" class="form-label text-white-50 small">Entreprise</label>
+                                    <input type="text" class="form-control bg-dark border-secondary text-white" 
+                                        id="company" name="company"
+                                        placeholder="Nom de votre entreprise (optionnel)">
+                                </div>
+                                
+                                <div class="col-12">
+                                    <label for="subject" class="form-label text-white-50 small">Sujet *</label>
+                                    <input type="text" class="form-control bg-dark border-secondary text-white" 
+                                        id="subject" name="subject" required
+                                        placeholder="Objet de votre demande publicitaire">
+                                    <div class="invalid-feedback">Veuillez préciser le sujet</div>
+                                </div>
+                                
+                                <div class="col-12">
+                                    <label for="request-type" class="form-label text-white-50 small">Type de demande *</label>
+                                    <select class="form-select bg-dark border-secondary text-white" 
+                                            id="request-type" name="request-type" required>
+                                        <option value="" disabled selected>Sélectionnez une option</option>
+                                        <option value="quote">Demande de devis publicitaire</option>
+                                        <option value="consultation">Conseil en stratégie média</option>
+                                        <option value="partnership">Partenariat de diffusion</option>
+                                        <option value="other">Autre demande</option>
+                                    </select>
+                                    <div class="invalid-feedback">Veuillez sélectionner une option</div>
+                                </div>
+                                
+                                <div class="col-12">
+                                    <label for="message" class="form-label text-white-50 small">Message *</label>
+                                    <textarea class="form-control bg-dark border-secondary text-white" 
+                                            id="message" name="message" rows="4" required
+                                            placeholder="Décrivez votre projet publicitaire en détails..."></textarea>
+                                    <div class="invalid-feedback">Veuillez écrire votre message</div>
+                                </div>
+                                
+                                <div class="col-12 mt-4">
+                                    <div class="form-check mb-3">
+                                        <input class="form-check-input" type="checkbox" id="consent" required>
+                                        <label class="form-check-label text-white-50 small" for="consent">
+                                            J'accepte que mes données soient utilisées pour être recontacté *
+                                        </label>
+                                    </div>
+                                    
+                                    <button type="submit" class="btn btn-primary px-4 py-3 w-100 rounded-3 fw-medium">
+                                        <span class="submit-text">Envoyer la demande</span>
+                                        <span class="spinner-border spinner-border-sm d-none" role="status" aria-hidden="true"></span>
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+
+                    <div class="col-lg-5 position-relative d-none d-lg-block">
+                        <div class="position-absolute top-0 start-0 w-100 h-100 bg-primary bg-opacity-10"></div>
+                        <img src="{% static 'assets/img/image_intelligence_artificielle.webp' %}" alt="Client échangeant avec notre équipe" class="img-fluid h-100 w-100 object-fit-cover">
+                        
+                        <div class="position-absolute bottom-0 start-0 p-4 text-white">
+                            <h5 class="mb-2">Besoin d'une assistance rapide ?</h5>
+                            
+                            <div class="d-flex align-items-center mb-2">
+                                <i class="bi bi-telephone-fill me-2 text-primary"></i>
+                                <a href="tel:+242053069148" class="text-white text-decoration-none">+242 06-153-31-49</a>
+                            </div>
+                            
+                            <div class="d-flex align-items-center">
+                                <i class="bi bi-envelope-fill me-2 text-primary"></i>
+                                <a href="mailto:contact@deepoctet.com" class="text-white text-decoration-none">contact@whilecom.com</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+{% endblock  %}

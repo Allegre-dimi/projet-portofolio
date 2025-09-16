@@ -1,0 +1,74 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+        <!-- Corps de la page -->
+
+        <main>
+            <div class="container-fluid p-0">
+                <div class="bg-dark text-white text-center d-flex align-items-center justify-content-center" 
+                     style="background-image: url('{% static 'assets/img/nous_contacter1.webp' %}'); 
+                            background-size: cover; 
+                            background-position: center; 
+                            height: 400px;">
+                    <h1 class="fw-bold bg-dark bg-opacity-50 p-3 rounded">Nos réalisations</h1>
+                </div>
+            </div>
+
+            <section class="bg-dark text-white py-5" aria-labelledby="services-heading">
+                <div class="container">
+
+                    <div class="row text-start mb-5 section-title">
+                        <h2 class="fw-bold">Ce que nous avons déjà accompli</h2>
+                        <p class="text-white">
+                            Campagnes publicitaires dynamiques, panneaux numériques, spots interactifs et solutions de communication modernes.
+                        </p>
+                    </div>
+                    
+                    <div class="row g-4">
+                        <!-- Carte réalisation 1 -->
+                        <div class="col-sm-6 col-lg-4">
+                            <div class="card border-0 shadow-sm rounded-3">
+                                <img src="{% static 'assets/img/image_realisation.webp' %}" 
+                                     alt="Panneau numérique urbain" 
+                                     class="card-img-top rounded-top" 
+                                     style="height:200px; object-fit:cover;" />
+                                <div class="card-body bg-white text-dark rounded-bottom position-relative">
+                                    <span class="badge bg-primary position-absolute top-0 end-0 translate-middle badge rounded-pill">Panneau Numérique</span>
+                                    <h5 class="card-title mt-4">Installation d’écrans publicitaires en zone urbaine</h5>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Carte réalisation 2 -->
+                        <div class="col-sm-6 col-lg-4">
+                            <div class="card border-0 shadow-sm rounded-3">
+                                <img src="{% static 'assets/img/image_realisation.webp' %}" 
+                                     alt="Campagne publicitaire digitale" 
+                                     class="card-img-top rounded-top" 
+                                     style="height:200px; object-fit:cover;" />
+                                <div class="card-body bg-white text-dark rounded-bottom position-relative">
+                                    <span class="badge bg-success position-absolute top-0 end-0 translate-middle badge rounded-pill">Campagne Digitale</span>
+                                    <h5 class="card-title mt-4">Diffusion dynamique de spots publicitaires</h5>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Carte réalisation 3 -->
+                        <div class="col-sm-6 col-lg-4">
+                            <div class="card border-0 shadow-sm rounded-3">
+                                <img src="{% static 'assets/img/image_realisation.webp' %}" 
+                                     alt="Plateforme de gestion publicitaire" 
+                                     class="card-img-top rounded-top" 
+                                     style="height:200px; object-fit:cover;" />
+                                <div class="card-body bg-white text-dark rounded-bottom position-relative">
+                                    <span class="badge bg-warning position-absolute top-0 end-0 translate-middle badge rounded-pill">Solution Numérique</span>
+                                    <h5 class="card-title mt-4">Plateforme de gestion et suivi des diffusions</h5>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+{% endblock %}

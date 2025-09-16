@@ -1,0 +1,94 @@
+/* Polices Google (Poppins et Roboto) */
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap');
+
+/* Titres */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Montserrat', sans-serif !important;
+    font-weight: 600 !important;
+}
+
+/* Textes */
+body, p, span, li {
+    font-family: 'Open Sans', sans-serif !important;
+    font-weight: 400 !important;
+}
+
+body {
+    padding-top: 80px !important;
+}
+
+.navbar {
+    transition: background-color 0.3s ease, backdrop-filter 0.3s ease !important;
+}
+
+.navbar.scrolled {
+    background-color: rgba(0, 0, 0, 0.6) !important;
+    backdrop-filter: blur(8px) !important;
+}
+
+
+/* Animation pulsation douce */
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.05);
+    opacity: 0.85;
+  }
+}
+
+/* Animation léger balancement horizontal */
+@keyframes swing {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(10px);
+  }
+}
+
+/* Animation déplacement vertical doux */
+@keyframes floatUpDown {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* Appliquer l’animation aux petites images */
+
+/* Petite image en haut à gauche : pulsation */
+.position-absolute.top-left {
+  animation: pulse 4s ease-in-out infinite;
+}
+
+/* Petite image en haut à droite : balancement */
+.position-absolute.top-right {
+  animation: swing 5s ease-in-out infinite;
+}
+
+/* Petite image en bas à gauche : flottement vertical */
+.position-absolute.bottom-left {
+  animation: floatUpDown 6s ease-in-out infinite;
+}
+
+/* Petite image en bas à droite : pulsation lente */
+.position-absolute.bottom-right {
+  animation: pulse 5s ease-in-out infinite;
+  animation-delay: 1s; /* Décalage pour la variation */
+}
+
+/* Supprimer le focus outline et box-shadow sur les boutons accordion */
+  .accordion-button:focus {
+    box-shadow: none !important;
+    outline: none !important;
+  }
+  /* Forcer la couleur blanche sur la flèche (pseudo-élément ::after) */
+  .accordion-button::after {
+    filter: invert(1) brightness(2) !important; /* rend la flèche blanche */
+  }

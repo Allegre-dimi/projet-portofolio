@@ -1,0 +1,95 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<main>
+    <div class="container-fluid p-0">
+        <div class="bg-dark text-white text-center d-flex align-items-center justify-content-center" style="background-image: url('{% static 'assets/img/image_qui_sommes_nous.webp' %}'); background-size: cover; background-position: center; height: 400px;">
+            <h1 class="fw-bold bg-dark bg-opacity-50 p-3 rounded">Qui sommes-nous ?</h1>
+        </div>
+    </div>
+
+    <section class="py-5">
+        <div class="container">
+            <!-- 1ère ligne -->
+            <div class="row align-items-center mb-5">
+                <div class="col-md-4 text-center">
+                    <img src="{% static 'assets/img/image_cloud.webp' %}" alt="Innovation publicitaire" class="img-fluid" style="max-width: 300px;">
+                </div>
+                <div class="col-md-8">
+                    <h6 class="text-uppercase text-primary">Fondation & Mission</h6>
+                    <h3 class="fw-bold">Moderniser la publicité avec des solutions numériques dynamiques</h3>
+                    <p>
+                        Nous sommes une entreprise spécialisée dans la <strong>diffusion publicitaire numérique</strong>. 
+                        Notre mission est d’accompagner les marques et entreprises en leur offrant des supports modernes, 
+                        interactifs et adaptés à leurs besoins pour optimiser la visibilité et l’efficacité de leurs campagnes.
+                    </p>
+                </div>
+            </div>
+
+            <!-- 2ème ligne -->
+            <div class="row align-items-center mb-5">
+                <div class="col-md-8 order-md-1 order-2">
+                    <h6 class="text-uppercase text-primary">Valeurs Fondamentales</h6>
+                    <h3 class="fw-bold">Innovation, accessibilité et impact</h3>
+                    <p>
+                        Nous croyons que la publicité doit être <strong>innovante, modulable et accessible</strong>. 
+                        Grâce à nos forfaits flexibles (Argent, Or et Platine), chaque client peut trouver la solution adaptée 
+                        pour atteindre efficacement sa cible et marquer les esprits.
+                    </p>
+                </div>
+                <div class="col-md-4 text-center order-md-2 order-1">
+                    <img src="{% static 'assets/img/image_composant_ordinateur.webp' %}" alt="Solutions modulables" class="img-fluid" style="max-width: 300px;">
+                </div>
+            </div>
+
+            <!-- 3ème ligne -->
+            <div class="row align-items-center">
+                <div class="col-md-4 text-center">
+                    <img src="{% static 'assets/img/image_intelligence_artificielle.webp' %}" alt="Vision" class="img-fluid" style="max-width: 300px;">
+                </div>
+                <div class="col-md-8">
+                    <h6 class="text-uppercase text-primary">Vision</h6>
+                    <h3 class="fw-bold">Devenir un acteur majeur de la publicité numérique en Afrique</h3>
+                    <p>
+                        Notre ambition est de révolutionner le secteur publicitaire en Afrique en proposant 
+                        des solutions numériques dynamiques et personnalisées. Nous voulons offrir à chaque 
+                        entreprise, petite ou grande, la possibilité de <strong>diffuser ses messages 
+                        avec impact, simplicité et efficacité</strong>.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5" style="background-color: #1111114b;">
+        <div class="container">
+            <h6 class="text-success">Notre équipe</h6>
+            <h2 class="fw-bold text-white mb-4">Les visages derrière l’innovation</h2>
+
+            <div class="row text-white">
+                <div class="col-12 border-bottom py-4 d-flex justify-content-between">
+                    <span>William ONDAYE</span>
+                    <span class="text-white-50">Fondateur & PDG</span>
+                </div>                
+                <div class="col-12 border-bottom py-4 d-flex justify-content-between">
+                    <span>Franck Souverain MAZIKOU</span>
+                    <span class="text-white-50">Tech Lead & Expert Publicité Digitale</span>
+                </div>
+                <div class="col-12 border-bottom py-4 d-flex justify-content-between">
+                    <span>Julio Allègre DIMI</span>
+                    <span class="text-white-50">Analyst programmeur & Data Analyst</span>
+                </div>
+                <div class="col-12 border-bottom py-4 d-flex justify-content-between">
+                    <span>Aniel M.</span>
+                    <span class="text-white-50">Designer UX-UI & Contenus Visuels</span>
+                </div>
+                <div class="col-12 py-4 d-flex justify-content-between">
+                    <span>Valmy M.</span>
+                    <span class="text-white-50">Responsable Solutions Numériques</span>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+{% endblock %}
